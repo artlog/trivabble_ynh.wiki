@@ -1,2 +1,2 @@
 
-https://serveur.slv-valbonne.fr/dokuwiki/slvpartage:trivabbleyunohost?s[]=scrabble
+https://serveur.slv-valbonne.fr/dokuwiki/slvpartage:trivabbleyunohost
